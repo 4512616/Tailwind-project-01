@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My tailwind project 01</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet" type="text/css" />
+</head>
+<body class="bg-white">
+    
+  
+
+    <div class="flex items-center justify-around p-3 bg-white shadow-sm">
+    
+        <div class="text-4xl font-bold text-gray-800">AKIRA</div>
+
+        <div class=" p-4 bg-white rounded-lg">
+            <ul class="flex space-x-4">
+                <li><a href="#" class="text-gray-600 hover:text-blue-500 hover:underline text-xl duration-300">Home</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-blue-500 hover:underline text-xl duration-300">Pages</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-blue-500 hover:underline text-xl duration-300">Blog</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-blue-500 hover:underline text-xl duration-300">Shop</a></li>
+                <li><a href="#" class="text-gray-600 hover:text-blue-500 hover:underline text-xl duration-300">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="mt-4 flex items-center space-x-8">
+            <h1 class="text-xl font-semibold mb-2 text-gray-700">Your Account</h1>
+            <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 text-lg">Login</button>
+        </div>
+    </div>
+
+    <!-- ////////////hero-sections//////////////// -->
+      
+    <div class="flex justify-around mt-10 gap-4 px-10 bg-gray-100 py-10 ">
+         <div class="w-[60%]">
+            <div class=" bg-cover bg-center w-full bg-[url('https://ibb.co.com/81Nbxt4')] h-[450px]">
+
+                <div class="flex flex-col items-start justify-center h-full px-8 ml-5 hover:scale-105 transition duration-500">
+                    <h1 class="text-4xl font-bold text-red-500 mb-4">Welcome to Akira</h1>
+                    <p class="text-lg text-blue-500 mb-6">Discover the best products and services with us.</p>
+                    <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 text-lg">Shop Now</button>
+                </div>  
+            </div>
+        </div>
+
+         <div class="w-[30%]">
+            <img src=".https://ibb.co.com/TxbS7L53" alt="" class="w-[320px] h-[220px] hover:scale-105 transition duration-300 rounded-lg">
+            <img src="https://ibb.co.com/JwGfMKtW" alt="" class="w-[320px] h-[220px] mt-4 rounded-lg hover:scale-105 transition duration-300 rounded-lg">
+         </div>
+    </div>
+            
+
+
+    <!-- products-sections -->
+
+    <div class="bg-gray-100  mt-10 py-10">
+        <div class="text-3xl font-bold text-center mt-10 mb-6 text-gray-800">Fresh From Our Farm</div>
+        <h1 class="text-2xl font-semibold text-center mb-6 text-gray-800">Our Products</h1>
+        <div class="grid grid-cols-4 gap-6 px-10 mt-10">
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/QvRCYBc8" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300 bg-gray-200">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 1</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$15.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+             </div>
+
+              <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/QvRCYBc8" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 2</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$12.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+   
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                 <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                 <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300  ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/SX3rsnJz" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 3</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$18.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                                
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/FLDjyS9Q" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 4</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$9.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/JFBfLQfC" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 5</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$14.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/TDCgY1bY" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 6</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$11.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/nNM0fFMb" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 7</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$13.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded transition duration-300 ml-[65px] hover:scale-105">Buy Now</button>
+            </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/cK0XckCj" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 8</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$16.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 ml-[65px] rounded transition duration-300  text-center hover:scale-105">Buy Now</button>
+           </div>
+    </div>
+   
+    <!-- discover the best products and services with us. -->
+
+    <div class="flex items-center justify-around mt-10 gap-4 px-10 bg-gray-200 py-10">
+        <div class="w-[50%] hover:scale-105 transition duration-300">
+            <img src="https://ibb.co.com/pBC0s5q2" alt="">
+        </div>
+        <div class="flex items-center justify-center h-[355px] bg-gray-200 ">
+            <div class="text-center">
+                <h1 class="text-3xl font-bold mb-4">Discover the Best Products and Services.</h1>
+                <p class="text-lg text-gray-600 mb-6">Explore our wide range of products and services designed to meet your needs.</p>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-5 rounded transition duration-500  hover:scale-105">Learn More</button>
+            </div>
+        </div>  
+    </div>
+
+
+    <!-- new-product-sections -->
+
+
+    <div class="mt-10">
+        <div class="text-center">
+            <h1 class="text-3xl font-bold text-center mb-6 text-gray-800">New Products</h1>
+            <p class="text-center text-gray-600 mb-6 text-gray-600">Check out our latest products and services.</p>
+        </div>
+
+        <div class="grid grid-cols-4 gap-6 px-10 mt-10">
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/N5fwPDb" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 1</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$19.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 ml-[65px] rounded transition duration-300  text-center hover:scale-105">Buy Now</button>
+           </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/6JF9yk2P" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 2</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$17.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 ml-[65px] rounded transition duration-300  text-center hover:scale-105">Buy Now</button>
+           </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/Y4hPZHhp" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 3</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$21.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 ml-[65px] rounded transition duration-300  text-center hover:scale-105">Buy Now</button>
+           </div>
+            <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/fYgFtB1v" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <h2 class="text-xl font-semibold mb-2 text-center">Product 4</h2>
+                <h3 class="text-center text-lg text-gray-700 mb-2">$13.99</h3>
+                <p class="text-gray-600 mb-4 text-center">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+
+                <div class="rating rating-sm rating-half rating-lg rating-xs flex justify-center mb-4">
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="1 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="2 star" checked="checked" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="3 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="4 star" />
+                <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" aria-label="5 star" />
+               </div>
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 ml-[65px] rounded transition duration-300  text-center hover:scale-105">Buy Now</button>
+           </div>
+        </div>
+    </div>
+
+    <div class="flex justify-around py-10 mt-[120px]">
+        <div class="hover:translate-y-[-10px] transition duration-500">
+            <img src="https://ibb.co.com/8gmPbyJ2" alt="">
+        </div>
+        <div class="hover:translate-y-[-10px] transition duration-500">
+            <img src="https://ibb.co.com/tpTNgcM2" alt="">
+        </div>
+    </div>
+
+
+    <!-- online-shopping-marketing -->
+
+    <div class="bg-gray-100  mt-10 text-center bg-[url('https://ibb.co.com/dJMGHpZX')] bg-cover bg-center h-[500px] ">
+        <div class="py-[60px]">
+             <p class="text-lg text-gray-800 font-bold">Fresh From Our Farm</p>
+             <h1 class="text-3xl font-bold mt-4 text-gray-800">What's client say ?</h1>
+             <p class="text-sm mt-5 text-gray-600">Lorem ipsum dolor sit amet consectetur, adipisicing elit. <br> Odio mollitia voluptatibus optio deserunt ut illo voluptate similique tempore quae, doloribus quidem recusandae provident,<br> delectus omnis veritatis quod ex deleniti  qui cupiditate fuga aliquid. Maiores dignissimos, <br> necessitatibus tempora omnis facere quasi? Necessitatibus explicabo incidunt sequi doloribus beatae tenetur fuga aliquid suscipit?</p>
+        </div>
+        <div>
+             <img src="https://ibb.co.com/tPCZyzQL" alt="" class="w-[110px] h-[110px] rounded-full mx-auto mb-4">
+                <h2 class="text-xl font-bold text-yellow-100">John Doe</h2>
+                <p class="text-gray-600 text-lg decoration-rose-950 font-bold">online marketing expert</p>
+        </div>
+    </div>
+
+   
+    <!--/////////// Blog-sections/////// -->
+
+    <div class="bg-gray-100 mt-10"> 
+        <div class="text-center py-10 py-[60px]">
+            <h3 class="text-xl font-bold text-gray-800">Fresh From Our Farm</h3>
+            <h1 class="text-3xl font-bold text-gray-800">From The Blog</h1>
+        </div>
+        <div class="flex justify-around mt-10 gap-4 px-10 bg-gray-100 py-10">
+            
+         <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300 shadow-lg">
+                <img src="https://ibb.co.com/KzDRDpjj" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <p class="font-bold">Lorem,Soluta modi neque distinctio, at ullam!</p>
+                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, enim.</p>
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-md">Read More</button>
+                
+            </div>
+
+           <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/V0jN0MCZ" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <p class="font-bold">Lorem,Soluta modi neque distinctio, at ullam!</p>
+                <p class="text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit sit.</p>
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-md">Read More</button>
+            </div>
+
+         <div class="bg-white rounded-lg shadow-md p-4 hover:shadow-lg transition duration-300">
+                <img src="https://ibb.co.com/VKKvrLC" alt="" class="w-full h-48 object-cover rounded-lg mb-4 hover:scale-105 transition duration-300">
+                <p class="font-bold">Lorem,Soluta modi neque distinctio, at ullam!</p>
+                <p class="text-sm">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Inventore, eum.</p>
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-white px-4 py-2 rounded-md">Read More</button>
+            </div>
+        </div>
+    </div>
+    <hr class="bg-gray-400 py-1">
+
+        <!--////////////// footer-sections //////////////-->
+
+         <div class="flex justify-around py-10">
+            <div>
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+            <div class="">
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+            <div>
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+            <div>
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+            <div>
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+            <div>
+                <img src="https://ibb.co.com/jvNtxqHt" alt="" class="hover:scale-105 transition duration-300">
+            </div>
+         </div>
+
+
+         <!-- ///////////////fotter-sections//////////////// -->
+
+         <div class="flex justify-around bg-gray-200 py-10 mt-10">
+            <div>
+                <h1 class="text-2xl text-gray-800">Contact Us</h1> <br>
+                <p class="text-gray-600">Lorem ipsum dolor sit amet, <br>consectetuer adipiscing elit. Donec odio.</p> <br>
+                <p class="text-gray-600">Address: 123 Fake Street, New York</p><br>
+                <p class="text-gray-600">Phone: (08) 8827 633354</p><br>
+                <p class="text-gray-600">Mail: contact@yoursite.com</p><br>
+                <p class="text-gray-600">Openning: 8:00 - 19:00, Mon - Sat</p>
+            </div>
+            <div class="">
+                <h1 class="text-2xl text-gray-800">Information</h1>
+                <p class="text-gray-600">About us</p>
+                <p class="text-gray-600">Lagel notic</p>
+                <p class="text-gray-600">Address</p>
+                <p class="text-gray-600">Other</p>
+                <p class="text-gray-600">Pyment</p>
+                <p class="text-gray-600">Supplice</p>
+                <p class="text-gray-600">Forget password</p>
+            </div>
+            <div>
+                <h1 class="text-2xl text-gray-800">My Account</h1>
+                <p class="text-gray-600">Lagel Notice</p>
+                <p class="text-gray-600">About Us</p>
+                <p class="text-gray-600">Wish list</p>
+                <p class="text-gray-600">Newslatter</p>
+                <p class="text-gray-600">Returns</p>
+                <p class="text-gray-600">Contact us</p>
+            </div>
+            <div>
+                <h1 class="text-2xl text-gray-800">Company</h1>
+                <p class="text-gray-600">About Us</p>
+                <p class="text-gray-600">Contact Us</p>  
+                <p class="text-gray-600">Privacy Policy</p>
+                <p class="text-gray-600">Terms & Conditions</p>
+                <p class="text-gray-600">Support</p>
+                <p class="text-gray-600">Site Map</p> 
+            </div>
+            <div>
+                <h1 class="text-2xl text-gray-800">INSTAGRAM</h1>
+                <div class="grid grid-cols-3 gap-2 mt-[87px]">
+                    <img src="https://ibb.co.com/zWXcxt6z" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+                    <img src="https://ibb.co.com/3yHqk6J5" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+                    <img src="https://ibb.co.com/pvXW4fth" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+                    <img src="https://ibb.co.com/3P40WWb" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+                    <img src="https://ibb.co.com/n8gFTGRc" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+                    <img src="https://ibb.co.com/ymscRDGT" alt="" class="w-full h-20 object-cover rounded-lg hover:scale-105 transition duration-300">
+            </div>
+        </div>
+  </div>
+
+        <!--//////////////// sub-footer//////////////// -->
+        <div class="flex justify-around bg-gray-100 py-10 mt-10">
+            <div class="text-center mb-4">
+                <h1 class="text-2xl">Newsletter sign - up</h1>
+                <p class="mt-2">Subscribe to our newsletter to get updates and offers.</p>
+            </div>
+
+            <div class="flex items-center border border-gray-300 rounded-md overflow-hidden">
+                <input type="email" placeholder="Enter your email" class="border border-gray-300 rounded-l-md py-2 px-5 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-r-md transition duration-300">Subscribe</button>
+            </div>
+
+            <div>
+                <p class="text-center mt-2 text-gray-600">Designed by Your Company</p>
+            </div>
+            
+            <div>
+                <p class="text-center mt-2 text-gray-600">Powered by Tailwind CSS</p>
+            </div>
+        </div>
+
+        <div class="flex justify-around bg-gray-900 py-10 mt-10">
+                <p class="text-center mt-2 text-gray-200">Copyright © 2026 Your Company. All rights reserved by Md Jobaer Hossen Jubu.</p>
+                <p class="text-center mt-2 text-gray-200 text-lg">Flow our company</p>
+                <div class="flex items-center justify-center mt-2">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXN9xSEe8unzPBEQOeAKXd9Q55efGHGB9BA&s" alt="" class="w-10 h-10 inline-block mx-2 hover:scale-110 transition duration-300">
+
+                    <img src="https://ibb.co.com/RkGRMBnQ" alt="" class="w-10 h-10 inline-block mx-2 hover:scale-110 transition duration-300">
+
+                    <img src="https://ibb.co.com/Y4B3yknP" alt="" class="w-10 h-10 inline-block mx-2 hover:scale-110 transition duration-300">
+
+                    <img src="https://ibb.co.com/XktH9cS2" alt="" class="w-10 h-10  inline-block mx-2 hover:scale-110 transition duration-300">
+                </div>
+         </div>
+</body>
+</html>
+
+<!-- https://akira-elementor.axonvip.com/demo3/en/ -->
+
+
